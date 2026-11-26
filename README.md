@@ -43,6 +43,16 @@ is required inside the container. The existing Discord mode remains available.
   quality and tool calling depend on the chosen model; hosted integrations still
   receive their requests.
 
+<a href="docs/local/artifacts.md">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/screenshots/plompy-demo.webp">
+    <img src="assets/screenshots/plompy-demo.gif" alt="Plompy Local reads the HTTP 429 section of RFC 6585, saves a Markdown note with its source and reads the saved note back." width="100%">
+  </picture>
+</a>
+
+This animation follows an MCP session on Plompy Local 0.13.1. The tool calls
+read RFC 6585, saved `http-429.md` and verified its contents.
+
 Plompy Local **0.13.1** includes ready-made Linux `amd64` and `arm64` images:
 `ghcr.io/dalkedev/plompy-engine:0.13.1-local` and the optional
 `ghcr.io/dalkedev/plompy-engine:0.13.1-local-browser`. Download the small starter kit;
